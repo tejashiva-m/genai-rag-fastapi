@@ -1,0 +1,7 @@
+services:
+  rag-api:
+    build: .
+    ports:
+      - "8000:8000"
+    # No external services: the demo vector store is in-memory.
+    # Add a real vector DB service here when you graduate from the demo.
